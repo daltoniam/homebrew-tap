@@ -5,21 +5,21 @@
 class Switchboard < Formula
   desc "Unified MCP server aggregating 17+ integrations (GitHub, Datadog, Linear, Slack, AWS, GCP, and more) behind a single endpoint"
   homepage "https://github.com/daltoniam/switchboard"
-  version "2026.1211.0"
+  version "2026.1213.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/daltoniam/switchboard/releases/download/v2026.1211.0/switchboard_2026.1211.0_darwin_amd64.tar.gz"
-      sha256 "0a9c1e3649a7908cb7e930c0bf81018d6c8f61684d4f8666fcfb882531866a37"
+      url "https://github.com/daltoniam/switchboard/releases/download/v2026.1213.0/switchboard_2026.1213.0_darwin_amd64.tar.gz"
+      sha256 "e3b1cf39e3a87f4497a9dead0ddc44d210aaefa4504ad7d2b540e977b9ec8c22"
 
       define_method(:install) do
         bin.install "switchboard"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/daltoniam/switchboard/releases/download/v2026.1211.0/switchboard_2026.1211.0_darwin_arm64.tar.gz"
-      sha256 "1d2508907e6aa07890c959c08a433aa29f0abfcf7103f6275a68add098a5e7df"
+      url "https://github.com/daltoniam/switchboard/releases/download/v2026.1213.0/switchboard_2026.1213.0_darwin_arm64.tar.gz"
+      sha256 "9e0c18a34f15756a3b48e771d20e8711daf1fd75328788fa4f1e34fae7d4701c"
 
       define_method(:install) do
         bin.install "switchboard"
@@ -29,15 +29,15 @@ class Switchboard < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/daltoniam/switchboard/releases/download/v2026.1211.0/switchboard_2026.1211.0_linux_amd64.tar.gz"
-      sha256 "12a877ad73cdfeb728d649e54157ab47a064a2e43e9eb996889d0d627863b005"
+      url "https://github.com/daltoniam/switchboard/releases/download/v2026.1213.0/switchboard_2026.1213.0_linux_amd64.tar.gz"
+      sha256 "b8fe9013a6c1d94d2f0410b6b26287011aef0e0a2c52f60d8c81a40fe44ac867"
       define_method(:install) do
         bin.install "switchboard"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/daltoniam/switchboard/releases/download/v2026.1211.0/switchboard_2026.1211.0_linux_arm64.tar.gz"
-      sha256 "7cf63424bc705991deb528bd1c45809d469902dd71cf0e4bc6971b95e8077fae"
+      url "https://github.com/daltoniam/switchboard/releases/download/v2026.1213.0/switchboard_2026.1213.0_linux_arm64.tar.gz"
+      sha256 "f16942adecec921316be2a2cce3d0445a678a71d471fa07972ab8ee08df1db43"
       define_method(:install) do
         bin.install "switchboard"
       end
